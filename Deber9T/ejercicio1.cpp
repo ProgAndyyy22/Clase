@@ -8,11 +8,10 @@ using namespace std;
 
 const int N = 7;
 
-// Llena la matriz con enteros aleatorios entre -5 y 5
 void llenar(int m[N][N]) {
     for (int i = 0; i < N; i++) {
         for (int j = 0; j < N; j++) {
-            m[i][j] = rand() % 11 - 5;   // rand()%11 da 0..10, al restar 5 queda -5..5
+            m[i][j] = rand() % 11 - 5;  
         }
     }
 }
@@ -28,7 +27,6 @@ void mostrar(const char* titulo, int m[N][N]) {
     cout << endl;
 }
 
-// Suma: se suman las celdas que ocupan la misma posicion
 void sumar(int a[N][N], int b[N][N], int c[N][N]) {
     for (int i = 0; i < N; i++) {
         for (int j = 0; j < N; j++) {
@@ -37,7 +35,6 @@ void sumar(int a[N][N], int b[N][N], int c[N][N]) {
     }
 }
 
-// Multiplicacion: c[i][j] = fila i de A por columna j de B
 void multiplicar(int a[N][N], int b[N][N], int c[N][N]) {
     for (int i = 0; i < N; i++) {
         for (int j = 0; j < N; j++) {
