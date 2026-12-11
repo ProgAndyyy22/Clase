@@ -1,3 +1,5 @@
+//Andy Araque
+//10 Diciembre 2026
 #include <cmath>
 
 void xy2polar(double x, double y, double &r, double &angulo) {
