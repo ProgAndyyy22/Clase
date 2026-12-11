@@ -1,3 +1,5 @@
+//Andy Araque
+//10 Diciembre 2026
 #include <cmath>
 
 void estadisticas(double m[], int n, double *suma,
